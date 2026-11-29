@@ -35,7 +35,7 @@
     "lint": "tsc --noEmit"
   },
   "dependencies": {
-    "algenta-sdk": "1.0.45"
+    "algenta-sdk": "1.0.46"
   },
   "devDependencies": {
     "@types/node": "^26.5.1",
